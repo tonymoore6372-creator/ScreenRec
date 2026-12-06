@@ -222,7 +222,7 @@ class ScreenRecordService : Service() {
         try { pfd?.close() } catch (_: IOException) {}
         pfd = null
 
-        outUri?.let { u ->
+        outUri?.also { u ->
             if (ok) {
                 val v = ContentValues().apply { put(MediaStore.Video.Media.IS_PENDING, 0) }
                 contentResolver.update(u, v, null, null)
