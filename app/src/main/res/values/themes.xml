@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.ScreenRec" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#121218</item>
+        <item name="android:statusBarColor">#121218</item>
+        <item name="android:navigationBarColor">#1C1C26</item>
+    </style>
+</resources>
